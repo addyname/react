@@ -1,16 +1,18 @@
 
-const Card = () => {
-    
-    return (
-        <>
-        <div className="cards">
-        <img src="src/assets/butterfly-img.jpg"></img>
-          <h2>Adnan</h2>
-          <p>Lorem ipsum is standard placeholder (or "dummy") text used in graphic design, web development, and publishing to preview layouts without distracting readers with actual words.</p>
-          <a href="#">Click</a>
-        </div>
-        </>
-    )
-}
+const Card = (props) => {
+  return (
+    <>
+      <div className="cards">
+        <img src={props.img}></img>
+        <h2>{props.name}</h2>
+        <p>
+          I am {props.age} years old.
+        </p>
+        <a href="#">{props.button}</a>
+      </div>
+    </>
+  );
+};
 
-export default Card
+export default Card;
+
