@@ -9,6 +9,7 @@ const App = () => {
         <Card img='src/assets/butterfly-img.jpg' name='Seemab Akhtar' age={28} button='Call to Seemab'/>
         <Card img='src/assets/bird-img.jpg' name='Taha Mubasshir' age={21} button='Call to Taha'/>
       </div>
+      
     </>
   );
 };
