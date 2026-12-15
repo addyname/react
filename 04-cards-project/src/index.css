@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: #fff;
+}
+p,
+a {
+  font-family: "Work Sans", sans-serif;
+  font-weight: 500;
+  color: #fff;
+}
+#meet {
+  background-color: #4551dd;
+  padding: 100px 15px;
+  display: flex;
+  justify-content: center;
+}
+.container {
+  width: 100%;
+  max-width: 1140px;
+}
+.row {
+  display: flex;
+  flex-direction: column;
+  row-gap: 50px;
+}
+.intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 30px;
+}
+.intro h1 {
+  font-size: 50px;
+  text-align: center;
+  line-height: 2.2rem;
+}
+.intro p {
+  font-size: 18px;
+  text-align: center;
+  max-width: 620px;
+}
+.partners {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.partners .partner-box {
+  flex: 0 0 calc(33% - 10px);
+  flex-wrap: wrap;
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 20px;
+}
+.partner-box:hover .partner-content {
+  transform: translateY(-5px);
+  transition: 0.5s ease-in-out;
+}
+.partner-box .partner-img img {
+  border-radius: 20px;
+  width: 100%;
+  min-height: 350px;
+  object-fit: cover;
+  object-position: top;
+}
+.partner-content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  margin-top: 20px;
+}
+.partner-content h2,
+.partner-content p,
+.partner-content a {
+  color: #000;
+  text-align: center;
+}
+.partner-content h2 {
+  font-size: 24px;
+}
+.partner-content p {
+  font-style: italic;
+  font-size: 14px;
+  font-weight: 400;
+}
+.partner-content a {
+  text-transform: uppercase;
+}
+
+@media (max-width: 1024px) {
+  #meet {
+    padding: 60px 15px;
+  }
+  .partners {
+    flex-wrap: wrap;
+    column-gap: 15px;
+    row-gap: 15px;
+  }
+  .partners .partner-box {
+    flex: 0 0 calc(50% - 7.5px);
+  }
+}
+
+@media (max-width: 767px) {
+  .row {
+    row-gap: 30px;
+  }
+  .partners .partner-box {
+    flex: 0 0 100%;
+  }
+  .intro {
+    row-gap: 20px;
+  }
+  .intro h1 {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .partners .partner-box {
+    padding: 30px 15px;
+  }
+  .partner-box .partner-img img {
+    min-height: 300px;
+  }
+}
+
+@media (max-width: 375px) and (min-width: 320px){
+  .partners .partner-box {
+    padding: 25px 15px;
+  }
+}
