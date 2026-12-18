@@ -1,9 +1,11 @@
+import style from '../header/Header.module.css'
+
 const Header = () => {
   return (
     <>
-      <div className="header">
+      <div className={style.header}>
         <h1>Header</h1>
-        <button className="btn">Header</button>
+        <button className={style.btn}>Header</button>
       </div>
     </>
   );

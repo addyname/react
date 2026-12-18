@@ -1,12 +1,12 @@
 
-import style from './Card.css'
+import style from '../card/Card.module.css'
 
 const Card = () => {
   return (
     <>
-      <div className={style.Card}>
+      <div className={style.card}>
         <h1>Card</h1>
-        <button className={style.button}>Card</button>
+        <button className={style.btn}>Card</button>
       </div>
     </>
   )
