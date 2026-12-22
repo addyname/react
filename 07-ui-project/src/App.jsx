@@ -1,10 +1,9 @@
 import React from 'react'
+import Team from './components/Team'
 
 const App = () => {
   return (
-    <div className='bg-amber-400'>
-      hello
-    </div>
+    <Team />
   )
 }
 
