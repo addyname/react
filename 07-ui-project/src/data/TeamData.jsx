@@ -8,7 +8,9 @@ export const teamData = [
         info: "Creative Usable Interface & Designer @Clevision",
         button: "Hire1",
         medIcon: "",
-        follower:"1k",
+        youtubefollow:"1k",
+        linkedinfollow:"2k",
+        instafollow:"3k",
     },
     {
         image: "src/assets/team/bird.jpg",
