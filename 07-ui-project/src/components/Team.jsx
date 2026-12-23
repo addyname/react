@@ -11,10 +11,11 @@ const Team = () => {
     <div className="team bg-gray-100 px-[15px] py-[50px] md:py-[80px] w-full flex justify-center">
       <div className=" w-full max-w-[1280px] flex justify-center gap-[10px] flex-wrap md:flex-nowrap">
     
-  {teamData.map(function(props){
+  {teamData.map(function(props, idx){
+    
     return (
-        <>
-         <div className="bg-white shadow-md rounded-[6px] w-[390px] md:w-1/3 relative px-[20px] md:px-[30px] py-[40px] flex flex-col gap-[30px] items-center">
+        
+         <div key={idx} className="bg-white shadow-md rounded-[6px] w-[390px] md:w-1/3 relative px-[20px] md:px-[30px] py-[40px] flex flex-col gap-[30px] items-center">
           
             <RiPokerHeartsFill className="absolute top-[10px] right-[10px]" color="#000" size={18} />
           
@@ -34,7 +35,7 @@ const Team = () => {
           </div>
 
           <div className="text-center">
-            <a className="bg-green-600 shadow-lg hover:bg-linear-to-t from-green-600 to-green-400 text-white px-[25px] py-[6px] rounded-[20px]"
+            <a className={`bg-green-600 shadow-lg hover:bg-linear-to-t from-green-600 to-green-400 ${props.btncolor} px-[25px] py-[6px] rounded-[20px]`}
               href="#">
               {props.button}
             </a>
@@ -49,7 +50,7 @@ const Team = () => {
                   className="bg-linear-to-t from-[#489ddf] to-[#4176c7] rounded-full p-[6px]"
                 />
               </a>
-              <p>{props.follower}</p>
+              <p>{props.youtubefollow}</p>
               <p>Followers</p>
             </div>
 
@@ -61,7 +62,7 @@ const Team = () => {
                   className="bg-linear-to-t from-[#489ddf] to-[#4176c7] rounded-full p-[6px]"
                 />
               </a>
-              <p>1k</p>
+              <p>{props.linkedinfollow}</p>
               <p>Followers</p>
             </div>
 
@@ -73,13 +74,14 @@ const Team = () => {
                   className="bg-linear-to-t from-[#489ddf] to-[#4176c7] rounded-full p-[6px]"
                 />
               </a>
-              <p>1k</p>
+              <p>{props.instafollow}</p>
               <p>Followers</p>
             </div>
+            
           </div>
         </div>
 
-        </>
+        
     )
   })}
 
