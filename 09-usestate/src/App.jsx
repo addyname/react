@@ -23,11 +23,31 @@ const App = () => {
     setAge(26)
   }
 
+  const [num, setNum] = useState(0)
+
+  const increaseNum = () => {
+    setNum(num+1)
+  }
+
+  const decreaseNum = () => {
+    setNum(num-1)
+  }
+
+  const resetNum = () => {
+    setNum(0)
+  }
+
   return (
     <>
     <h1>I am {name} Ahmad</h1>
     <h2>I am {age} years old</h2>
     <button onClick={change}>Change</button>
+
+    <h1>Increase and Decrease</h1>
+    <h2>{num}</h2>
+    <button onClick={increaseNum}>Increase</button>
+    <button onClick={decreaseNum}>Decrease</button>
+    <button onClick={resetNum}>Reset</button>
     </>
   )
 }
