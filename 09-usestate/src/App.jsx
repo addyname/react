@@ -18,9 +18,10 @@
 const App = () => {
   return (
     <div>
-      Hello 
+      Hello World
     </div>
   )
 }
 
 export default App
+
