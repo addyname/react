@@ -10,16 +10,25 @@
 5. useRef - mutable values hold karne ke liye jo re-render trigger na karein, ya DOM access karne ke liye.
 
 6. useMemo & useCallback - optimization ke liye, unnecessary re-renders avoid karne ke liye.
-*/ 
+*/
 
-
-
+import { useState } from "react"
 
 const App = () => {
+  const [name, setName] = useState('Adnan');
+  const [age, setAge] = useState(25);
+
+  function change(){
+    setName('Zaid')
+    setAge(26)
+  }
+
   return (
-    <div>
-      Hello World
-    </div>
+    <>
+    <h1>I am {name} Ahmad</h1>
+    <h2>I am {age} years old</h2>
+    <button onClick={change}>Change</button>
+    </>
   )
 }
 
