@@ -15,8 +15,8 @@
 import { useState } from "react"
 
 const App = () => {
-  const [name, setName] = useState('Adnan');
-  const [age, setAge] = useState(25);
+  const [name, setName] = useState('Adnan')
+  const [age, setAge] = useState(25)
 
   function change(){
     setName('Zaid')
